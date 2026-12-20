@@ -265,7 +265,7 @@ function renderHome() {
    <div class="book-grid">${members.map(({b,i})=>{
     const total=totalQuestions(b),done=answerCount(b),pct=total?Math.round(done/total*100):0;
     return `<button type="button" class="book-card" data-open="${i}">
-      <div class="card-top"><span class="card-order">${String(i+1).padStart(2,"0")} / 16</span><span class="card-open">打开阅读页 ↗</span></div>
+      <div class="card-top"><span class="card-order">${String(i+1).padStart(2,"0")} / 20</span><span class="card-open">打开阅读页 ↗</span></div>
       <h3>${esc(b.title)}</h3><div class="author">${esc(b.author||"作者未填写")}</div>
       <div class="card-desc">${esc(b.why||b.desc||"")}</div>
       <div class="card-bottom"><span class="progress-text">${done}/${total} 个问题已回答</span><span class="progress-track"><span class="progress-fill" style="display:block;width:${pct}%"></span></span>${b.custom?'<span class="tag">自定义</span>':""}</div>
